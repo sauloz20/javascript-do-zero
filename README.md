@@ -1,16 +1,16 @@
 # JavaScript do Zero
 
-Registro da minha jornada de aprendizado em JavaScript, do b�sico ao avan�ado, com teoria, exerc�cios e desafios pr�ticos.
+Registro da minha jornada de aprendizado em JavaScript, do básico ao avançado, com teoria, exercícios e desafios práticos.
 
 **Autor:** Saulo Gabriel
 
 ## Aulas
 
-| Aula | Conte�do | Situa�ao |
+| Aula | Conteúdo | Situação |
 | --- | --- | --- |
-| 01 | Introdu�ao ao JavaScript e console.log() | Conclu�da |
-| 02 | Vari�veis: let, const, var, reatribui�ao e concatena�ao | Conclu�da |
-| 03 | Tipos de dados | Pr�xima aula |
+| 01 | Introdução ao JavaScript e console.log() | Concluída |
+| 02 | Variáveis: let, const, var, reatribuição e concatenação | Concluída |
+| 03 | Tipos de dados: string, number, boolean e typeof | Em andamento (próximo: undefined) |
 
 ## Como executar
 
@@ -19,10 +19,11 @@ Com o Node.js instalado, abra o terminal nesta pasta e execute:
 ```bash
 node aula01.js
 node aula02.js
+node aula03.js
 ```
 
-Cada arquivo cont�m os exerc�cios e coment�rios referentes a uma aula. Exemplos que geram erros de prop�sito ficam comentados para nao interromper a execu�ao.
+Cada arquivo contém os exercícios e comentários referentes a uma aula. Exemplos que geram erros de propósito ficam comentados para não interromper a execução.
 
 ## Objetivo
 
-Desenvolver autonomia em JavaScript por meio de pr�tica, revisao e resolu�ao de desafios.
+Desenvolver autonomia em JavaScript por meio de prática, revisão e resolução de desafios.
