@@ -10,7 +10,8 @@ Registro da minha jornada de aprendizado em JavaScript, do básico ao avançado,
 | --- | --- | --- |
 | 01 | Introdução ao JavaScript e console.log() | Concluída |
 | 02 | Variáveis: let, const, var, reatribuição e concatenação | Concluída |
-| 03 | Tipos de dados: string, number, boolean e typeof | Em andamento (próximo: undefined) |
+| 03 | Tipos de dados: string, number, boolean, undefined, null, typeof e conversões | Concluída |
+| 04 | Operadores aritméticos | Próxima aula |
 
 ## Como executar
 
